@@ -8,16 +8,16 @@ web
 
 ## Users
 
-Equipos de cajas de ahorro y cooperativas en Ecuador que evalúan un sistema de gestión.
+Equipos de cajas de ahorro y cajas comunales en Ecuador que evalúan un sistema de gestión.
 
 ## Product Purpose
 
-Presentar SICAFIN en un sitio comercial estático con varias páginas. El contenido se actualiza en el repositorio. El canal de contacto se habilita cuando se defina un correo comercial.
+Presentar SICAFIN en un sitio comercial estático con varias páginas. El contenido se actualiza en el repositorio. Los visitantes pueden solicitar una demostración en vivo por WhatsApp.
 
 ## Capabilities and Constraints
 
-La documentación de SICAFIN respalda la instalación local con base cifrada y la ventanilla conectada al servidor de la entidad. Las referencias regulatorias y las estadísticas sectoriales enlazan a la SEPS.
+El manual de SICAFIN describe una aplicación Windows conectada al servidor de la entidad. Las referencias regulatorias y las estadísticas sectoriales enlazan a la SEPS. Los escenarios de uso son ilustrativos.
 
 ## Brand Commitments
 
-Nombre SICAFIN, isotipo original y español de Ecuador. Los casos ilustrativos están identificados como ejemplos.
+Nombre SICAFIN, isotipo original y español de Ecuador. El proyecto parte de una necesidad identificada en el primer ciclo universitario y se desarrolla como tesis y emprendimiento.

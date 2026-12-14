@@ -1,4 +1,5 @@
-export const commercialEmail = '';
+export const whatsappNumber = '593980520307';
+export const contactNumber = '098 052 0307';
 
 export const navigation = [
   { id: 'producto', label: 'Producto' },
@@ -8,30 +9,37 @@ export const navigation = [
   { id: 'contacto', label: 'Contacto' },
 ] as const;
 
+export const cashFlow = [
+  { icon: 'cash', title: 'Abrir el turno', description: 'Selecciona tu caja y declara el efectivo con el que empieza la atención.' },
+  { icon: 'record', title: 'Registrar la atención', description: 'Consulta al socio y registra depósitos, retiros o cobros según tu perfil.' },
+  { icon: 'close', title: 'Cuadrar y cerrar', description: 'Cuenta por denominación, compara los saldos y adjunta el acta de arqueo.' },
+] as const;
+
 export const modules = [
-  { title: 'Socios', description: 'Organiza el padrón, las fichas y el historial de cada socio.' },
-  { title: 'Ahorros y aportes', description: 'Gestiona cuentas, depósitos, retiros y certificados de aportación.' },
-  { title: 'Créditos', description: 'Sigue solicitudes, aprobaciones, cuotas y pagos.' },
-  { title: 'Caja y ventanilla', description: 'Registra movimientos y realiza aperturas, cierres y arqueos de turno.' },
-  { title: 'Contabilidad', description: 'Consulta el plan de cuentas, los asientos y los cierres contables.' },
-  { title: 'Reportes', description: 'Consulta y exporta reportes de la operación.' },
+  { title: 'Socios y personas', description: 'Registra fichas, contactos y consentimientos. Consulta la información del socio antes de abrirle una cuenta o atender una solicitud.' },
+  { title: 'Ahorros', description: 'Abre cuentas según el producto configurado. Registra depósitos, retiros y transferencias, y consulta el saldo antes de aplicar un movimiento.' },
+  { title: 'Créditos y cobranza', description: 'Registra solicitudes, garantías y garantes. Sigue la decisión del comité, el desembolso y la gestión de cuotas o atrasos.' },
+  { title: 'Caja y bóveda', description: 'Gestiona turnos, cobros y movimientos con bóveda. El arqueo compara el efectivo contado con el saldo esperado del turno.' },
+  { title: 'Contabilidad y tesorería', description: 'Revisa asientos y auxiliares, concilia movimientos bancarios y prepara cierres y estados financieros.' },
+  { title: 'Reportes y auditoría', description: 'Consulta la bitácora, genera reportes y prepara archivos para su revisión. Los perfiles de acceso determinan qué puede consultar o registrar cada usuario.' },
 ];
 
-export const operatingModes = [
-  {
-    title: 'Instalación local',
-    description: 'La aplicación de escritorio guarda los datos en una base cifrada en el equipo y permite operar sin conexión a internet.',
-  },
-  {
-    title: 'Ventanilla conectada',
-    description: 'Los puestos autorizados se conectan al servidor de la entidad por HTTPS para abrir turnos, registrar movimientos manuales y confirmar arqueos.',
-  },
+export const installation = [
+  { title: 'Puestos Windows', description: 'Instala la aplicación en los equipos que usarán los perfiles autorizados de tu entidad.' },
+  { title: 'Servidor y red local', description: 'Los puestos se comunican con el servidor SICAFIN de tu entidad por una conexión segura. Una red local configurada permite conectarlos entre sí.' },
+  { title: 'Cuenta activa', description: 'Cada persona inicia sesión con el perfil que le corresponde. Los permisos definen qué operaciones puede registrar, revisar o autorizar.' },
 ];
+
+export const projectStory = [
+  { icon: 'discover', title: 'Una pregunta desde el primer ciclo', description: 'Al conocer el trabajo de las cajas de ahorro, nos preguntamos qué herramienta podría ayudarles a llevar un registro claro de socios, ahorros y créditos durante la atención diaria.' },
+  { icon: 'build', title: 'Lo que aprendimos tomó forma', description: 'Fuimos puliendo nuestras habilidades de análisis, diseño y desarrollo a lo largo de la carrera. Probamos ideas, corregimos lo que no funcionaba y fuimos conectando el trabajo de ventanilla con el de contabilidad.' },
+  { icon: 'launch', title: 'Una tesis y un proyecto para emprender', description: 'El problema que nos acompañó desde el primer ciclo se convirtió en nuestra tesis y en la base de SICAFIN como emprendimiento. Hoy podemos mostrar el sistema en una demo y conversar con cada entidad sobre su forma de trabajar.' },
+] as const;
 
 export const examples = [
-  { title: 'Caja de ahorro comunitaria', description: 'Organiza el padrón de socios y registra depósitos, retiros y cierres desde una instalación local.' },
+  { title: 'Caja de ahorro comunitaria', description: 'Organiza el padrón de socios y registra depósitos, retiros y cierres desde los puestos habilitados.' },
   { title: 'Caja de ahorro institucional', description: 'Da seguimiento a solicitudes, cuotas y pagos de crédito de sus socios.' },
-  { title: 'Cooperativa con varias ventanillas', description: 'Conecta puestos autorizados para gestionar turnos, movimientos manuales y arqueos.' },
+  { title: 'Entidad con varios puestos autorizados', description: 'Conecta los puestos de una oficina al servidor de la entidad para gestionar turnos, cobros y arqueos de acuerdo con sus permisos.' },
 ];
 
 export const seps = {
@@ -48,11 +56,11 @@ export const sectorFigures = [
 
 export const news = [
   {
-    title: 'SICAFIN en instalación local y ventanilla conectada',
-    category: 'Comunicado',
-    summary: 'Conoce qué requiere cada modalidad y qué operaciones admite la ventanilla conectada.',
-    body: 'En la instalación local, SICAFIN funciona con una base cifrada en el equipo. La modalidad conectada permite a los puestos autorizados usar el servidor de la entidad para abrir turnos, registrar movimientos manuales de efectivo y confirmar arqueos.',
-    link: { page: 'producto', fragment: 'modalidades', label: 'Comparar modalidades' },
+    title: 'Qué necesita una caja para instalar SICAFIN',
+    category: 'Guía',
+    summary: 'Conoce qué equipos, conexión y cuentas necesita el personal para empezar.',
+    body: 'La aplicación de escritorio se instala en los equipos autorizados. Cada puesto se conecta al servidor configurado para la entidad y cada usuario inicia sesión con su cuenta. En la demostración puedes revisar qué hace falta para preparar ese entorno.',
+    link: { page: 'producto', fragment: 'modalidades', label: 'Ver requisitos de instalación' },
   },
   {
     title: 'Dónde consultar las referencias de la SEPS para cajas de ahorro',

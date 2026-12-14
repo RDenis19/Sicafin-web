@@ -11,7 +11,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Las vistas están en `src/pages` y la navegación común en `src/components`. Los datos comerciales y publicaciones se editan en `src/content.ts`. Asigna el correo comercial a `commercialEmail` para habilitar el enlace de solicitud de demo.
+Las vistas están en `src/pages` y la navegación común en `src/components`. Los datos comerciales y publicaciones se editan en `src/content.ts`. El número de contacto y el destino de las solicitudes de demo se configuran en `src/content.ts`.
 
 ```sh
 pnpm lint
@@ -19,7 +19,7 @@ pnpm build
 pnpm preview
 ```
 
-GitHub Actions publica `dist/` en [GitHub Pages](https://rdenis19.github.io/Sicafin-web/) al actualizar `main`. Para una publicación manual, usa un alojamiento estático con documentos `index.html` por directorio. El build genera los ocho documentos y sus recursos. React activa el menú y la galería en el navegador. Las páginas, sus enlaces y las publicaciones se pueden leer con JavaScript desactivado.
+GitHub Actions publica `dist/` en [GitHub Pages](https://rdenis19.github.io/Sicafin-web/) al actualizar `main`. Para una publicación manual, usa un alojamiento estático con documentos `index.html` por directorio. El build genera los ocho documentos y sus recursos. React activa el manejo del teclado en el menú móvil. Las páginas, sus enlaces y las publicaciones se pueden leer con JavaScript desactivado.
 
 ## Instalador de Windows
 
@@ -27,8 +27,7 @@ Las descargas de la web apuntan al instalador de 64 bits en [GitHub Releases](ht
 
 ## Recursos
 
-- Logo y foto de Loja procedentes de SICAFIN Desktop.
-- Capturas de Resumen, Ventanilla y Administración procedentes de la documentación de demostración de SICAFIN Desktop, con las entradas de origen `image28.png`, `image47.png` e `image31.png` en la versión revisada de la tesis.
+- Isotipo procedente de SICAFIN Desktop. El recorrido de ventanilla describe los pasos de apertura, atención, arqueo y cierre del manual de usuario actual.
 - Manrope distribuida bajo SIL Open Font License. Licencia en `public/media/manrope-OFL.txt`.
 
 [Guía de aplicaciones multipágina de Vite](https://vite.dev/guide/build.html#multi-page-app)

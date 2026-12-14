@@ -1,31 +1,19 @@
+import { DemoLink } from '../components/DemoLink';
 import { PageHeading } from '../components/PageHeading';
-import { commercialEmail } from '../content';
-import { pageHref } from '../routes';
+import { contactNumber } from '../content';
 
 export function ContactPage() {
-  const demoHref = commercialEmail
-    ? `mailto:${commercialEmail}?subject=${encodeURIComponent('Solicitud de demo de SICAFIN')}`
-    : null;
-
   return (
     <>
-      <PageHeading page="contacto" label="Contacto" title="Contacto comercial."
-        description="Información para conversar sobre la operación de tu caja o cooperativa y conocer el sistema." />
+      <PageHeading page="contacto" label="Contacto" title="Ve SICAFIN en vivo"
+        description="Escríbenos por WhatsApp para coordinar una demostración y revisar los procesos que más le interesan a tu equipo." />
       <section className="tinted">
         <div className="container section editorial-grid">
-          <h2>Demostraciones de SICAFIN</h2>
+          <h2>Cómo solicitar la demostración</h2>
           <div className="prose">
-            {demoHref ? (
-              <>
-                <p>Cuéntanos qué módulos te interesan y cómo trabajan tus equipos de caja y contabilidad.</p>
-                <a className="button" href={demoHref}>Solicitar una demo por correo <span aria-hidden="true">↗</span></a>
-              </>
-            ) : (
-              <>
-                <p>El correo para consultas y demostraciones se publicará aquí cuando esté disponible.</p>
-                <a className="text-link" href={pageHref('contacto', 'producto')}>Mientras tanto, explora el producto <span aria-hidden="true">→</span></a>
-              </>
-            )}
+            <p>Cuéntanos el nombre de tu entidad, qué te gustaría ver y cuándo podría acompañarte tu equipo. Podemos dedicar la sesión a una jornada de ventanilla, al seguimiento de créditos o a la configuración de perfiles.</p>
+            <DemoLink />
+            <p>WhatsApp {contactNumber}</p>
           </div>
         </div>
       </section>

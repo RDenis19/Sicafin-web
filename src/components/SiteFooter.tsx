@@ -15,7 +15,7 @@ export function SiteFooter({ page }: { page: PageId }) {
       <div className="container footer-inner">
         <div>
           <Brand page={page} />
-          <p>Software para cajas de ahorro<br />y cooperativas en Ecuador.</p>
+          <p>Software para cajas de ahorro<br />y cajas comunales en Ecuador.</p>
         </div>
         <nav aria-label="Enlaces del pie de página">
           {resources.map(item => <a key={item.page} href={pageHref(page, item.page)}>{item.label}</a>)}
