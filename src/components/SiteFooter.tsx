@@ -1,25 +1,36 @@
 import { pageHref, type PageId } from '../routes';
+import { DemoLink } from './DemoLink';
 import { Brand } from './SiteHeader';
 
-const resources = [
-  { page: 'producto', label: 'Producto' },
-  { page: 'novedades', label: 'Novedades' },
-  { page: 'estadisticas', label: 'Estadísticas' },
-  { page: 'normativa', label: 'Marco regulatorio' },
-  { page: 'contacto', label: 'Contacto' },
+const groups = [
+  { label: 'SICAFIN', links: [
+    { page: 'producto', label: 'Producto' },
+    { page: 'socios', label: 'Socios' },
+    { page: 'nosotros', label: 'Nosotros' },
+  ] },
+  { label: 'Recursos', links: [
+    { page: 'novedades', label: 'Novedades' },
+    { page: 'estadisticas', label: 'Estadísticas' },
+    { page: 'normativa', label: 'Marco regulatorio' },
+    { page: 'contacto', label: 'Contacto' },
+  ] },
 ] as const;
 
 export function SiteFooter({ page }: { page: PageId }) {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <div>
+        <div className="footer-brand">
           <Brand page={page} />
-          <p>Software para cajas de ahorro<br />y cajas comunales en Ecuador.</p>
+          <p>Software de escritorio para cajas de ahorro y comunales en Ecuador.</p>
+          <DemoLink className="text-link" />
         </div>
-        <nav aria-label="Enlaces del pie de página">
-          {resources.map(item => <a key={item.page} href={pageHref(page, item.page)}>{item.label}</a>)}
-        </nav>
+        {groups.map(({ label, links }) => (
+          <nav key={label} aria-label={label === 'SICAFIN' ? 'Enlaces de SICAFIN' : 'Recursos'}>
+            <p>{label}</p>
+            {links.map(item => <a key={item.page} href={pageHref(page, item.page)}>{item.label}</a>)}
+          </nav>
+        ))}
       </div>
     </footer>
   );

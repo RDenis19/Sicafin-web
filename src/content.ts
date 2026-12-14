@@ -16,12 +16,12 @@ export const cashFlow = [
 ] as const;
 
 export const modules = [
-  { title: 'Socios y personas', description: 'Registra fichas, contactos y consentimientos. Consulta la información del socio antes de abrirle una cuenta o atender una solicitud.' },
-  { title: 'Ahorros', description: 'Abre cuentas según el producto configurado. Registra depósitos, retiros y transferencias, y consulta el saldo antes de aplicar un movimiento.' },
-  { title: 'Créditos y cobranza', description: 'Registra solicitudes, garantías y garantes. Sigue la decisión del comité, el desembolso y la gestión de cuotas o atrasos.' },
-  { title: 'Caja y bóveda', description: 'Gestiona turnos, cobros y movimientos con bóveda. El arqueo compara el efectivo contado con el saldo esperado del turno.' },
-  { title: 'Contabilidad y tesorería', description: 'Revisa asientos y auxiliares, concilia movimientos bancarios y prepara cierres y estados financieros.' },
-  { title: 'Reportes y auditoría', description: 'Consulta la bitácora, genera reportes y prepara archivos para su revisión. Los perfiles de acceso determinan qué puede consultar o registrar cada usuario.' },
+  { icon: 'people' as const, title: 'Socios y personas', description: 'Registra fichas, contactos y consentimientos. Consulta la información del socio antes de abrirle una cuenta o atender una solicitud.' },
+  { icon: 'cash' as const, title: 'Ahorros', description: 'Abre cuentas según el producto configurado. Registra depósitos, retiros y transferencias, y consulta el saldo antes de aplicar un movimiento.' },
+  { icon: 'record' as const, title: 'Créditos y cobranza', description: 'Registra solicitudes, garantías y garantes. Sigue la decisión del comité, el desembolso y la gestión de cuotas o atrasos.' },
+  { icon: 'window' as const, title: 'Caja y bóveda', description: 'Gestiona turnos, cobros y movimientos con bóveda. El arqueo compara el efectivo contado con el saldo esperado del turno.' },
+  { icon: 'close' as const, title: 'Contabilidad y tesorería', description: 'Revisa asientos y auxiliares, concilia movimientos bancarios y prepara cierres y estados financieros.' },
+  { icon: 'chart' as const, title: 'Reportes y auditoría', description: 'Consulta la bitácora, genera reportes y prepara archivos para su revisión. Los perfiles de acceso determinan qué puede consultar o registrar cada usuario.' },
 ];
 
 export const installation = [
@@ -37,9 +37,9 @@ export const projectStory = [
 ] as const;
 
 export const examples = [
-  { title: 'Caja de ahorro comunitaria', description: 'Organiza el padrón de socios y registra depósitos, retiros y cierres desde los puestos habilitados.' },
-  { title: 'Caja de ahorro institucional', description: 'Da seguimiento a solicitudes, cuotas y pagos de crédito de sus socios.' },
-  { title: 'Entidad con varios puestos autorizados', description: 'Conecta los puestos de una oficina al servidor de la entidad para gestionar turnos, cobros y arqueos de acuerdo con sus permisos.' },
+  { icon: 'people' as const, title: 'Caja de ahorro comunitaria', description: 'Consulta la ficha del socio antes de registrar un depósito o un retiro. Al final del turno, revisa el efectivo con el arqueo.' },
+  { icon: 'record' as const, title: 'Caja de ahorro institucional', description: 'Ubica en qué etapa está cada solicitud de crédito y consulta qué cuotas están pendientes antes de atender al socio.' },
+  { icon: 'server' as const, title: 'Entidad con varios puestos autorizados', description: 'Conecta los puestos de la oficina al servidor. Ventanilla registra los cobros y el personal autorizado revisa el cuadre del turno.' },
 ];
 
 export const seps = {
@@ -49,12 +49,19 @@ export const seps = {
 };
 
 export const sectorFigures = [
-  { value: '55,79 %', label: 'de la población adulta tiene al menos una cuenta de depósitos en el sector.' },
-  { value: '13,19 %', label: 'de la población adulta tiene al menos un crédito vigente en el sector.' },
-  { value: '99,4 %', label: 'de la población vive en un cantón con al menos un punto de atención del sector.' },
+  { name: 'Cuentas de depósitos', value: '55,79 %', label: 'de la población adulta tiene al menos una cuenta de depósitos en el sector.' },
+  { name: 'Crédito vigente', value: '13,19 %', label: 'de la población adulta tiene al menos un crédito vigente en el sector.' },
+  { name: 'Puntos de atención', value: '99,4 %', label: 'de la población vive en un cantón con al menos un punto de atención del sector.' },
 ];
 
 export const news = [
+  {
+    title: 'Qué revisar antes de cerrar el turno',
+    category: 'Ventanilla',
+    summary: 'El cierre empieza por saber cuánto dinero se recibió, cuánto salió y cuánto efectivo hay en caja.',
+    body: 'Cuenta billetes y monedas por denominación y compara el resultado con el saldo esperado. Si hay una diferencia, revisa los movimientos del turno antes de adjuntar el acta de arqueo y cerrar.',
+    link: { page: 'producto', fragment: 'ventanilla', label: 'Ver el flujo de ventanilla' },
+  },
   {
     title: 'Qué necesita una caja para instalar SICAFIN',
     category: 'Guía',
