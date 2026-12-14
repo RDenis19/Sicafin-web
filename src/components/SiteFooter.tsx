@@ -1,4 +1,4 @@
-import { pageHref, type PageId } from '../routes';
+import { docHref, pageHref, type PageId } from '../routes';
 import { DemoLink } from './DemoLink';
 import { Brand } from './SiteHeader';
 
@@ -29,6 +29,11 @@ export function SiteFooter({ page }: { page: PageId }) {
           <nav key={label} aria-label={label === 'SICAFIN' ? 'Enlaces de SICAFIN' : 'Recursos'}>
             <p>{label}</p>
             {links.map(item => <a key={item.page} href={pageHref(page, item.page)}>{item.label}</a>)}
+            {label === 'Recursos' && (
+              <a href={docHref(page, 'Manual-de-Usuario-SICAFIN.pdf')} download="Manual-de-Usuario-SICAFIN.pdf">
+                Manual de usuario (PDF)
+              </a>
+            )}
           </nav>
         ))}
       </div>

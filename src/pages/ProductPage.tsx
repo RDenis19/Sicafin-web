@@ -1,6 +1,7 @@
 import { CashFlow } from '../components/CashFlow';
 import { DemoLink } from '../components/DemoLink';
 import { DownloadInstaller } from '../components/DownloadInstaller';
+import { ManualSection } from '../components/ManualSection';
 import { PageHeading } from '../components/PageHeading';
 import { StageIcon } from '../components/StageIcon';
 import { installation, modules } from '../content';
@@ -9,6 +10,7 @@ const sections = [
   { id: 'ventanilla', label: 'Ventanilla' },
   { id: 'modulos', label: 'Módulos' },
   { id: 'modalidades', label: 'Instalación' },
+  { id: 'manual', label: 'Manual de usuario' },
   { id: 'descarga', label: 'Descarga' },
 ];
 
@@ -64,14 +66,14 @@ export function ProductPage() {
         </ol>
       </section>
 
-      <section className="tinted" id="descarga" aria-labelledby="descarga-titulo">
-        <div className="container section editorial-grid">
-          <div>
-            <h2 id="descarga-titulo">Instalador para Windows</h2>
-            <p>La descarga es una versión preliminar. Para probarla necesitas una cuenta activa y acceso a un servidor SICAFIN configurado.</p>
-          </div>
-          <div className="action-panel"><DownloadInstaller /></div>
+      <ManualSection page="producto" tinted />
+
+      <section className="container section editorial-grid" id="descarga" aria-labelledby="descarga-titulo">
+        <div>
+          <h2 id="descarga-titulo">Instalador para Windows</h2>
+          <p>La descarga es una versión preliminar. Para probarla necesitas una cuenta activa y acceso a un servidor SICAFIN configurado.</p>
         </div>
+        <div className="action-panel"><DownloadInstaller /></div>
       </section>
     </>
   );

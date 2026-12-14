@@ -10,6 +10,7 @@ const paths = {
   server: 'M3 4h18v6H3zm0 10h18v6H3zm4-7h.01M7 17h.01m7-10h3m-3 10h3',
   chart: 'M4 4v16h16M8 16v-4m5 4V8m5 8V5',
   message: 'M21 11.5a8.5 8.5 0 0 1-8.5 8.5H5l1.4-3.3A8.5 8.5 0 1 1 21 11.5ZM9 11h6m-6 3h4',
+  book: 'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Zm0 14.5A2.5 2.5 0 0 1 6.5 17.5H20',
 } as const;
 
 export type StageIconName = keyof typeof paths;

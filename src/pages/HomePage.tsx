@@ -1,6 +1,7 @@
 import { CashFlow } from '../components/CashFlow';
 import { DemoLink } from '../components/DemoLink';
 import { DownloadInstaller } from '../components/DownloadInstaller';
+import { ManualSection } from '../components/ManualSection';
 import { StageIcon } from '../components/StageIcon';
 import { pageHref } from '../routes';
 
@@ -64,6 +65,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      <ManualSection page="inicio" />
     </>
   );
 }

@@ -24,3 +24,7 @@ export function pageHref(from: PageId, to: PageId, fragment?: string) {
 export function mediaHref(page: PageId, filename: string) {
   return `${pageHref(page, 'inicio')}media/${filename}`;
 }
+
+export function docHref(page: PageId, filename: string) {
+  return `${pageHref(page, 'inicio')}docs/${filename}`;
+}
